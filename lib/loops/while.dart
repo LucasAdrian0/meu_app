@@ -14,6 +14,7 @@ void main(List<String> arguments) {
   double acumulador = 0;
   while (line != "S") {
     var numero = double.parse(line ?? "");
+    acumulador = acumulador + numero;
     print("Digite um numero ou 'S' para sair");
     line = stdin.readLineSync(encoding: utf8);
   }
